@@ -1,11 +1,11 @@
-**Team Members:**
+## **Team Members:**
 *  Shihaful Islam Ornob (2254901012) - shihafulornob9012
 *  Md. Mahadi Hasan Shakib (2254901020) - mahadishakib18-ctrl
 *  Md. Shahrukh Hossain (2254901054) - heresome10
 *  Md. Sakib Hasan (2254901060) - sakibhasan017
 *  Shameha Fatema Shemonty (2254901092) - Shemonty
 
-**Project Overview:**
+## **Project Overview:**
 
 The Golden Medical Hospital Portal is a web-based healthcare platform designed to communication and interactions between patients and doctors. Patients can register/login, search for doctors, book and manage appointments, view prescriptions, and provide feedback. Doctors can manage their schedules and respond to patient requests, while admins oversee profiles, feedback, and generate reports.
 
