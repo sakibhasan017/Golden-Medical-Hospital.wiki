@@ -13,5 +13,4 @@ The Golden Medical Hospital Portal is a web-based healthcare platform designed t
 
 * Visual Style: A clean and user-friendly interface with consistent layouts and simple navigation to ensure better accessibility.
 
-<p>Admin Dashboard</p>
-<img src="/Golden-Medical-Hospital.wiki/Resources/images/admin.jpg"></img>
+<img src="Resources/images/admin.jpg"></img>
