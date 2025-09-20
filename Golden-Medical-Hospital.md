@@ -12,5 +12,4 @@ The Golden Medical Hospital Portal is a web-based healthcare platform designed t
 * Target Platform: Standard web browsers (Chrome, Firefox, Safari, Edge) on Windows and Android.
 
 * Visual Style: A clean and user-friendly interface with consistent layouts and simple navigation to ensure better accessibility.
-
-<img src="Resources/images/Home.jpeg"></img>
+<img src="/Resources/Home.jpeg"></img>
