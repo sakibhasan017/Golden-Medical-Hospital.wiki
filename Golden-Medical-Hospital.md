@@ -24,7 +24,7 @@ The Golden Medical Hospital Portal is a web-based healthcare platform designed t
 ## Register page: <br>
 ![Register](https://github.com/user-attachments/assets/e1241ce3-24b6-4a12-8f9b-e567e42536a5)
 
-## ## Patient Dashboard: <br>
+## Patient Dashboard: <br>
 ![Patient dashboard](https://github.com/user-attachments/assets/371bdd02-119c-4118-9828-6268ea3b38c0)
 
 ## Doctor Dashboard: <br>
