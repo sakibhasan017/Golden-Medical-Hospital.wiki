@@ -13,15 +13,23 @@ The Golden Medical Hospital Portal is a web-based healthcare platform designed t
 
 * Visual Style: A clean and user-friendly interface with consistent layouts and simple navigation to ensure better
 
+## **Project flow screens and flow:**
+
+Homepage:
 ![Home](https://github.com/user-attachments/assets/16fb7124-cc64-4748-bc7c-74bfdf2311a2)
 
+Login Page:
 ![Login](https://github.com/user-attachments/assets/775eb429-dcc1-4988-a7cb-fcf0736f7e0c)
  accessibility.
 
+Register page:
 ![Register](https://github.com/user-attachments/assets/e1241ce3-24b6-4a12-8f9b-e567e42536a5)
 
-
+Patient Dashboard:
 ![Patient dashboard](https://github.com/user-attachments/assets/371bdd02-119c-4118-9828-6268ea3b38c0)
 
+Doctor Dashboard:
 ![Doctor dashboard](https://github.com/user-attachments/assets/7b207799-3f95-46fd-964d-7b46feb29b80)
+
+Admin Dashboard:
 ![Admin dashboard](https://github.com/user-attachments/assets/d59ea68f-eb49-4a3d-85a6-310d82029ec2)
