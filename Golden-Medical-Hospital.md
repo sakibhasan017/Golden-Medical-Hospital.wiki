@@ -35,7 +35,131 @@ The Golden Medical Hospital Portal is a web-based healthcare platform designed t
 
 # **User Interface:**
 
+## 1. Homepage
+- **Logo & Tagline**
+- **Navigation Bar**
+  - Home
+  - About Us
+  - Specialties
+  - Health Check
+  - Online Report
+  - Login
+- **Search**
+  - Search bar with search icon
+- **Quick Access Buttons**
+  - Find a Doctor
+  - Request Appointment
+  - Patient & Doctor Policies
+- **Why Choose Us?** (section)
+  - Specialties
+  - Health Check Packages
+  - Reviews
+
+---
+
+## 2. Admin Dashboard
+- **New Doctor Requests**
+  - Accept / Reject
+- **Feedback & Reviews**
+  - Approve / Reject
+- **Doctor Activity**
+  - Summary view with charts/graphs
+
+---
+
+## 3. Doctor Dashboard
+- **Upcoming Appointments**
+  - Calendar-based view
+- **Profile**
+  - Edit user profile
+
+---
+
+## 4. Register Page
+- **Register as a Patient**
+  - Name
+  - Email
+  - Phone
+  - Age
+  - Blood Group
+- **Register as a Doctor**
+  - Name
+  - Email
+  - Phone
+  - Age
+  - Designation
+  - Certification (attachment upload)
+  - Department
+  - Bio
+  - Image / ID upload
+
+---
+
+## 5. Login Page
+- **Login Options**
+  - Login as Doctor
+  - Login as Patient
+- **Fields**
+  - Email
+  - Password
+  - Login button
+  - Link: *Don't have an account? Register now!*
+
+---
+
+## 6. Patient Dashboard
+- **Search Doctor**
+- **Book Appointment**
+- **View Prescription**
+- **Online Report**
+- **Previous History**
+- **Edit User Profile**
+
+
 # **Usage:**
+
+## Login Flow
+- User selects role: **Doctor / Patient / Admin**
+- Enter credentials
+  - **Valid login** → Redirect to respective Dashboard
+  - **Invalid login** → Show error message
+- New users can click **Register Now** to create an account
+
+---
+
+## Patient Flow
+- Search Doctor by specialty
+- Book Appointment with selected doctor
+- View uploaded **Prescriptions** and **Online Reports**
+- Access **Previous History** of past consultations
+- Update personal details via **Edit User Profile**
+
+---
+
+## Doctor Flow
+- View **Upcoming Appointments** in a calendar-based layout
+- After consultation:
+  - Upload prescriptions/reports for patients
+- Update profile details (bio, specialization, etc.)
+
+---
+
+## Admin Flow
+- Review **New Doctor Requests** (Approve/Reject)
+- Monitor **Feedback / Reviews** from patients
+- Track **Doctor Activity Summary** through dashboard charts
+
+---
+
+## Registration Flow
+- **As Patient**  
+  - Fill: Name, Email, Phone, Age, Blood Group  
+  - Submit
+- **As Doctor**  
+  - Fill: Name, Email, Phone, Age, Designation, Certification, Department, Bio, Image  
+  - Submit
+- **On success** → Redirect to Login
+
 
 # **Assets:**
 
