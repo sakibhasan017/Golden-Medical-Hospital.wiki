@@ -31,4 +31,5 @@ Note Taker: MD. Mahadi Hasan Shakib
 
 *	Allocate one/two team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
 
-[Meeting Agenda 01.pdf](https://github.com/user-attachments/files/22572067/Meeting.Agenda.01.pdf)
+<img width="713" height="807" alt="image" src="https://github.com/user-attachments/assets/7cd77085-63a1-4d32-9ab1-4a226db29727" />
+
