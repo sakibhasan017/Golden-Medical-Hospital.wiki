@@ -1,5 +1,4 @@
 
-# Meeting Minutes 01
 
 **Date/Location:** 10 September 2025, Discord  
 **Start Time:** 10:30 PM  
