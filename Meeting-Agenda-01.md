@@ -1,9 +1,9 @@
 ## Meeting Agenda
 
-Date/Location: 10-September-2025 at 10:30 am in Discord
+**Date/Location:** 10-September-2025 at 10:30 am in Discord
 
-Meeting Chair: MD. Sakib Hasan
-Note Taker: MD. Mahadi Hasan Shakib
+**Meeting Chair:** MD. Sakib Hasan <br>
+**Note Taker:** MD. Mahadi Hasan Shakib
 
 ## Information Updates/Reminders
 
