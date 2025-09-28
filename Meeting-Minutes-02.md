@@ -28,4 +28,5 @@
 | Set up documentation structure in **JSDoc**   | SFS, MHS, SRK    | 06/10/2025 |
 | Enforce **Airbnb JavaScript Style Guide**     | SIO, SH          | 06/10/2025 |
 
----
+
+<img width="869" height="794" alt="image" src="https://github.com/user-attachments/assets/80cd7ebe-bd87-47ad-be64-333e911b1943" />
