@@ -1,9 +1,9 @@
 ## Meeting Agenda
 
-Date/Location: 27-September-2025 at 9.00 am in Discord
+**Date/Location:** 27-September-2025 at 9.00 am in Discord
 
-Meeting Chair: Shameha Fatema Shemonty
-Note Taker: Shihaful Islam Ornob
+**Meeting Chair:** Shameha Fatema Shemonty <br>
+**Note Taker:** Shihaful Islam Ornob
 
 ## Information Updates/Reminders
 
