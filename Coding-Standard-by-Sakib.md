@@ -66,6 +66,7 @@ const user = {
   id: 1,
   name: 'Alice',
 };
+```
 
 ## React / Next.js Conventions
 
@@ -73,6 +74,7 @@ const user = {
 - Prefer arrow functions.  
 ```javascript
 const add = (a, b) => a + b;
+```
 
 ### Props
 - Always destructure props.  
@@ -80,6 +82,7 @@ const add = (a, b) => a + b;
 function User({ name, age }) {
   return <p>{name}</p>;
 }
+```
 
 ## Backend (Node.js + Express)
 - Always use async/await with try/catch.  
@@ -92,12 +95,14 @@ app.get('/user', async (req, res) => {
     res.status(500).send({ error: err.message });
   }
 });
+```
 
 ## Mongoose / MongoDB
 - Models: PascalCase  
 - Collections: lowercase plural  
 ```javascript
 const User = mongoose.model('User', userSchema, 'users');
+```
 
 ## Documentation & Comments
 
@@ -111,17 +116,20 @@ const User = mongoose.model('User', userSchema, 'users');
 const getUser = async (id) => {
   return User.findById(id);
 };
+```
 
 -Explain WHY, not WHAT.
 ```javascript
 // retrying failed request with exponential backoff
 i++;
+```
 
 ## Imports & Exports
 - Use ES6 modules, not require.  
 ```javascript
 import express from 'express';
 export default app;
+```
 
 ## Important Tool: Airbnb Style Guide
 
@@ -137,11 +145,13 @@ When you install ESLint + Airbnb config, it means ESLint will enforce the Airbnb
 3. Install the Airbnb config:  
 ```bash
 npm install --save-dev eslint eslint-config-airbnb eslint-plugin-import eslint-plugin-jsx-a11y eslint-plugin-react eslint-plugin-react-hooks
+```
 4. Extend Airbnb in .eslintrc.json:
 ```javascript
 {
   "extends": ["airbnb", "airbnb/hooks"]
 }
+```
 
 5. Now ESLint checks your code against Airbnb rules.
 
