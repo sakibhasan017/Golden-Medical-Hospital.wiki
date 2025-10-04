@@ -1,7 +1,7 @@
 # Coding Standard: MERN + Next.js (Airbnb Style)
 
 **Date:** 04 October 2025  
-**Prepared By:** Sakib Hasan (SH)  
+**Prepared By:** MD. Sakib Hasan (SH)  
 
 ---
 
