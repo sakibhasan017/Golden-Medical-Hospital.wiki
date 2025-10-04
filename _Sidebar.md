@@ -1,1 +1,1 @@
-[📄 Coding Standard](resources/Coding Standard.pdf){target=_blank}
+[📄 Coding Standard](Resources/Coding Standard.pdf){target=_blank}
