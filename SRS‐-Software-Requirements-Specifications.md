@@ -1,4 +1,11 @@
-# Introduction {#ch:intro}
+# Golden Medical Hospital
+
+**Created by:** SA, SIO, MHS, SFS, SRK 
+
+**Date:** October 2025
+
+
+# Introduction
 
 ## Purpose
 
@@ -101,7 +108,7 @@ involve several important risks that must be carefully managed:
     financial consequences. This includes secure storage of medical
     records and proper handling of personal information.
 
-# Overall Description {#Overall Description}
+# Overall Description 
 
 ## User Classes and Characteristics
 
@@ -187,7 +194,7 @@ The project assumes:
 -   The hospital management will ensure that using this portal aligns
     with local healthcare laws and privacy regulations.
 
-# Requirements {#Requirements}
+# Requirements 
 
 ## Functional Requirements
 
@@ -482,8 +489,8 @@ can receive priority assistance.
     prioritized, overriding regular appointment scheduling when
     necessary.
 
-::: appendices
-# Glossary
+# Appendices
+## Glossary
 
 -   **SRS:** Software Requirements Specification --- A formal document
     that defines the functional and non-functional requirements of the
@@ -498,4 +505,4 @@ can receive priority assistance.
 -   **User Classes:** Distinct categories of system users: Patients,
     Doctors, and Administrators, each with specific roles and
     privileges.
-:::
+
