@@ -220,7 +220,7 @@ npx standard -fix
 **Example**
 
 To automatically format code on save:
-
+```bash
 {
 
 "editor.formatOnSave": true,
@@ -228,6 +228,7 @@ To automatically format code on save:
 "standard.enable": true
 
 }
+```
 
 **Summary**
 
